@@ -1,0 +1,7 @@
+// Main.java
+public class Main {
+    public static void main(String[] args) {
+        Patient p1 = new Patient(1, "John", 30);
+        p1.display();
+    }
+}
